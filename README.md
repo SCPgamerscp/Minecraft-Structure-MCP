@@ -114,3 +114,7 @@ python -m pytest -q
 ```
 
 ブロックIDと State 値の同梱データは [PrismarineJS minecraft-data](https://github.com/PrismarineJS/minecraft-data) の Java 1.20 データ（1.20.1 の対応データ）から抽出したものです。元プロジェクトは README で MIT License と記載しています。構造物NBTの処理は `nbtlib`、MCP 通信は公式 Python SDK の `mcp` を利用します。
+
+## ライセンス
+
+本プロジェクト独自のコードとドキュメントは [MIT License](LICENSE) です。同梱のブロックデータには、上流の由来と条件が別途適用されます。[第三者データの注記](src/minecraft_structure_mcp/data/THIRD_PARTY_NOTICES.txt) を参照してください。

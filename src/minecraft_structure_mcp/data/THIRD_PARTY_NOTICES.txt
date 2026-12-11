@@ -1,0 +1,11 @@
+Third-party data notice
+
+blocks_1_20_1.json contains block IDs and state values extracted from the
+Java 1.20 data for Minecraft 1.20.1 in PrismarineJS minecraft-data:
+https://github.com/PrismarineJS/minecraft-data
+
+The upstream README declares MIT and notes that some data is derived from
+wiki.vg and the Minecraft Wiki. Retain applicable upstream notices and terms.
+The MIT license for Minecraft-Structure-MCP's original code does not alter
+any rights or terms governing the underlying data.
+https://github.com/PrismarineJS/minecraft-data#license

@@ -19,4 +19,4 @@ minecraft-structure-mcp = "minecraft_structure_mcp.server:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-minecraft_structure_mcp = ["data/*.json", "data/*.html"]
+minecraft_structure_mcp = ["data/*.json", "data/*.html", "data/THIRD_PARTY_NOTICES.txt"]
